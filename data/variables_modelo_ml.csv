@@ -1,0 +1,10 @@
+Variable,Frecuencia,Periodo,Uso_Modelo
+Google Trends - Tecnología,Mensual,2019-2024,Predictor
+Google Trends - Software,Mensual,2019-2024,Predictor
+Google Trends - Telecomunicaciones,Mensual,2019-2024,Predictor
+CNMC - Ingresos Trimestrales,Trimestral,2019-2024,Target/Predictor
+CNMC - Líneas Móviles,Trimestral,2019-2024,Predictor
+INE - Cifra Negocios,Anual,2019-2023,Target
+INE - Personal Ocupado,Anual,2019-2023,Predictor
+INE - Gasto I+D,Anual,2019-2023,Predictor
+OECD - Value Added ICT,Anual,2010-2023,Target/Benchmark
